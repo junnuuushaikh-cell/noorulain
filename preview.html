@@ -1,0 +1,1087 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Noor Ul Ain Hijab | Premium Hijab Collection</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+/* HEADER */
+
+header {
+  background: #000;
+  color: white;
+  padding: 16px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-area img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.logo {
+  font-size: 21px;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #aaa;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 480px;
+  background: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  position: relative;
+}
+
+.hero-content h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  color: #ccc;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: black;
+  padding: 14px 28px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: transparent;
+  color: white;
+}
+
+.black-btn {
+  background: black;
+  color: white;
+  border: 1px solid black;
+}
+
+.black-btn:hover {
+  background: white;
+  color: black;
+}
+
+/* COMMON SECTION */
+
+section {
+  padding: 65px 7%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 35px;
+}
+
+/* SEARCH */
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  width: 100%;
+  max-width: 450px;
+  padding: 14px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 15px;
+}
+
+/* FILTERS */
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border: 1px solid #111;
+  background: white;
+  cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: black;
+  color: white;
+}
+
+/* PRODUCTS */
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product {
+  border: 1px solid #eee;
+  padding: 12px;
+  transition: .3s;
+  position: relative;
+}
+
+.product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.product img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  background: #f2f2f2;
+}
+
+.product h3 {
+  margin: 14px 0 8px;
+  font-size: 17px;
+}
+
+.price {
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+.product-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.product-actions button {
+  flex: 1;
+  padding: 11px 5px;
+  border: 1px solid black;
+  cursor: pointer;
+  background: black;
+  color: white;
+}
+
+.product-actions .wish {
+  flex: 0 0 45px;
+  background: white;
+  color: black;
+  font-size: 18px;
+}
+
+.product-actions button:hover {
+  opacity: .75;
+}
+
+/* OFFER */
+
+.offer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.offer h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.offer p {
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+/* ABOUT */
+
+.about {
+  text-align: center;
+  background: #f7f7f7;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  color: #555;
+  line-height: 1.9;
+}
+
+/* CART */
+
+.cart {
+  border: 1px solid #ddd;
+  padding: 25px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-item button {
+  border: none;
+  background: none;
+  color: #c00;
+  cursor: pointer;
+}
+
+.cart-total {
+  text-align: right;
+  margin: 20px 0;
+  font-size: 21px;
+}
+
+.cart-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* CHECKOUT */
+
+.checkout {
+  max-width: 600px;
+  margin: 30px auto 0;
+  padding: 25px;
+  border: 1px solid #ddd;
+}
+
+.checkout h3 {
+  margin-bottom: 20px;
+}
+
+.checkout input,
+.checkout textarea {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+.checkout textarea {
+  resize: vertical;
+}
+
+/* REVIEWS */
+
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.review {
+  background: #f5f5f5;
+  padding: 25px;
+  line-height: 1.8;
+}
+
+.stars {
+  color: #111;
+  margin-bottom: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.contact p {
+  color: #ccc;
+  margin: 15px 0;
+}
+
+.contact-links {
+  margin-top: 25px;
+}
+
+.contact-links a {
+  display: inline-block;
+  padding: 13px 25px;
+  background: white;
+  color: black;
+  text-decoration: none;
+  margin: 7px;
+  font-weight: bold;
+}
+
+.contact-links a:hover {
+  background: #ccc;
+}
+
+/* FOOTER */
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #333;
+}
+
+footer p {
+  color: #aaa;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* ANIMATION */
+
+.fade-in {
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+  header {
+    flex-wrap: wrap;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .product img {
+    height: 190px;
+  }
+
+  .reviews {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 380px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+}
+
+@media(max-width: 380px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+  <div class="logo-area">
+    <img src="images/logo.png" alt="Noor Ul Ain Logo">
+    <h2 class="logo">NOOR UL AIN</h2>
+  </div>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <nav id="navbar">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#shop" onclick="closeMenu()">Shop</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#cart" onclick="closeMenu()">Cart 🛒</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<div class="hero fade-in" id="home">
+
+  <div class="hero-content">
+
+    <h1>Elegance in Every Wrap.</h1>
+
+    <p>Discover Your Perfect Hijab Style</p>
+
+    <a href="#shop" class="btn">EXPLORE COLLECTION</a>
+
+  </div>
+
+</div>
+
+<!-- SHOP SECTION -->
+
+<section id="shop">
+
+  <h2 class="section-title">Our Collection</h2>
+
+  <p class="section-subtitle">
+    Find Your Perfect Style
+  </p>
+
+  <div class="search-box">
+    <input
+      type="text"
+      id="search"
+      placeholder="Search hijab..."
+      oninput="renderProducts()"
+    >
+  </div>
+
+  <div class="filters">
+
+    <button class="filter-btn active"
+      onclick="setCategory('All',this)">All</button>
+
+    <button class="filter-btn"
+      onclick="setCategory('Chiffon',this)">Chiffon</button>
+
+    <button class="filter-btn"
+      onclick="setCategory('Jersey',this)">Jersey</button>
+
+    <button class="filter-btn"
+      onclick="setCategory('Cotton',this)">Cotton</button>
+
+    <button class="filter-btn"
+      onclick="setCategory('Premium',this)">Premium</button>
+
+  </div>
+
+  <div class="products" id="products"></div>
+
+</section>
+
+<!-- OFFER SECTION -->
+
+<div class="offer">
+
+  <h2>Discover Your Elegance</h2>
+
+  <p>New Collection Coming Soon</p>
+
+  <a href="#shop" class="btn">SHOP NOW</a>
+
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+  <h2 class="section-title">About Us</h2>
+
+  <p>
+    Welcome to Noor Ul Ain Hijab.
+    We believe that elegance is in simplicity.
+    Explore our beautiful hijab collection
+    and discover styles made for your everyday
+    confidence and comfort.
+  </p>
+
+</section>
+
+<!-- WISHLIST -->
+
+<section id="wishlist">
+
+  <h2 class="section-title">My Wishlist ♥</h2>
+
+  <p class="section-subtitle">
+    Your Favourite Collections
+  </p>
+
+  <div class="products" id="wishlistProducts"></div>
+
+</section>
+
+<!-- CART -->
+
+<section id="cart">
+
+  <h2 class="section-title">Shopping Cart 🛒</h2>
+
+  <p class="section-subtitle">
+    Your Selected Products
+  </p>
+
+  <div class="cart">
+
+    <div id="cartItems">
+      Your cart is empty.
+    </div>
+
+    <h3 class="cart-total" id="total">
+      Total: ₹0
+    </h3>
+
+    <div class="cart-actions">
+
+      <button class="btn black-btn" onclick="clearCart()">
+        Clear Cart
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- CHECKOUT -->
+
+  <div class="checkout">
+
+    <h3>Customer Details</h3>
+
+    <form id="checkoutForm">
+
+      <input
+        type="text"
+        id="customerName"
+        placeholder="Your Full Name"
+        required
+      >
+
+      <input
+        type="tel"
+        id="customerPhone"
+        placeholder="Your Phone Number"
+        pattern="[0-9]{10}"
+        required
+      >
+
+      <textarea
+        id="customerAddress"
+        placeholder="Your Full Address"
+        rows="4"
+        required
+      ></textarea>
+
+      <button type="submit" class="btn black-btn">
+        Place Order on WhatsApp
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section>
+
+  <h2 class="section-title">Customer Love</h2>
+
+  <p class="section-subtitle">
+    What Our Customers Say
+  </p>
+
+  <div class="reviews">
+
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>Beautiful collection and elegant designs.</p>
+      <b>Customer</b>
+    </div>
+
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>Love the simplicity and premium style.</p>
+      <b>Customer</b>
+    </div>
+
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>Great collection for everyday wear.</p>
+      <b>Customer</b>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <h2 class="section-title">Connect With Us</h2>
+
+  <p>Stay connected with Noor Ul Ain Hijab.</p>
+
+  <div class="contact-links">
+
+    <a href="https://www.instagram.com/noorulainhijab/"
+       target="_blank">
+       Instagram
+    </a>
+
+    <a href="https://wa.me/919307953606"
+       target="_blank">
+       WhatsApp
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h3>NOOR UL AIN HIJAB</h3>
+
+  <p>Elegance in Every Wrap.</p>
+
+  <p>© 2026 Noor Ul Ain Hijab. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+/* PRODUCT DATA */
+
+const products = [
+
+  {
+    id: 1,
+    name: "Black Chiffon Hijab",
+    price: 299,
+    category: "Chiffon",
+    image: "images/hijab1.png"
+  },
+
+  {
+    id: 2,
+    name: "White Classic Hijab",
+    price: 299,
+    category: "Cotton",
+    image: "images/hijab2.png"
+  },
+
+  {
+    id: 3,
+    name: "Grey Premium Hijab",
+    price: 349,
+    category: "Premium",
+    image: "images/hijab3.png"
+  },
+
+  {
+    id: 4,
+    name: "Brown Jersey Hijab",
+    price: 399,
+    category: "Jersey",
+    image: "images/hijab4.png"
+  },
+
+  {
+    id: 5,
+    name: "Cream Chiffon Hijab",
+    price: 349,
+    category: "Chiffon",
+    image: "images/hijab5.png"
+  },
+
+  {
+    id: 6,
+    name: "Premium Black Hijab",
+    price: 449,
+    category: "Premium",
+    image: "images/hijab6.png"
+  }
+
+];
+
+let cart = [];
+let wishlist = [];
+let selectedCategory = "All";
+
+/* DISPLAY PRODUCTS */
+
+function renderProducts() {
+
+  const search = document.getElementById("search")
+    .value.toLowerCase();
+
+  const container = document.getElementById("products");
+
+  const filtered = products.filter(product => {
+
+    const matchesSearch =
+      product.name.toLowerCase().includes(search);
+
+    const matchesCategory =
+      selectedCategory === "All" ||
+      product.category === selectedCategory;
+
+    return matchesSearch && matchesCategory;
+
+  });
+
+  container.innerHTML = filtered.map(product => `
+
+    <div class="product">
+
+      <img src="${product.image}"
+           alt="${product.name}"
+           onerror="this.src='https://placehold.co/400x400/f2f2f2/111?text=Add+Your+Photo'">
+
+      <h3>${product.name}</h3>
+
+      <p class="price">₹${product.price}</p>
+
+      <div class="product-actions">
+
+        <button onclick="addToCart(${product.id})">
+          Add To Cart
+        </button>
+
+        <button class="wish"
+          onclick="toggleWishlist(${product.id})">
+          ♥
+        </button>
+
+      </div>
+
+    </div>
+
+  `).join("");
+
+  if(filtered.length === 0) {
+    container.innerHTML = "<p>No products found.</p>";
+  }
+
+}
+
+/* CATEGORY FILTER */
+
+function setCategory(category, button) {
+
+  selectedCategory = category;
+
+  document.querySelectorAll(".filter-btn")
+    .forEach(btn => btn.classList.remove("active"));
+
+  button.classList.add("active");
+
+  renderProducts();
+
+}
+
+/* ADD TO CART */
+
+function addToCart(id) {
+
+  const product = products.find(p => p.id === id);
+
+  cart.push(product);
+
+  updateCart();
+
+  alert(product.name + " added to cart!");
+
+}
+
+/* UPDATE CART */
+
+function updateCart() {
+
+  const container = document.getElementById("cartItems");
+
+  let total = 0;
+
+  if(cart.length === 0) {
+
+    container.innerHTML = "Your cart is empty.";
+
+  } else {
+
+    container.innerHTML = cart.map((item,index) => `
+
+      <div class="cart-item">
+
+        <span>${item.name} - ₹${item.price}</span>
+
+        <button onclick="removeItem(${index})">
+          Remove
+        </button>
+
+      </div>
+
+    `).join("");
+
+  }
+
+  cart.forEach(item => total += item.price);
+
+  document.getElementById("total").innerText =
+    "Total: ₹" + total;
+
+}
+
+/* REMOVE ITEM */
+
+function removeItem(index) {
+
+  cart.splice(index,1);
+
+  updateCart();
+
+}
+
+/* CLEAR CART */
+
+function clearCart() {
+
+  cart = [];
+
+  updateCart();
+
+}
+
+/* WISHLIST */
+
+function toggleWishlist(id) {
+
+  if(wishlist.includes(id)) {
+
+    wishlist = wishlist.filter(item => item !== id);
+
+  } else {
+
+    wishlist.push(id);
+
+  }
+
+  renderWishlist();
+
+}
+
+function renderWishlist() {
+
+  const container =
+    document.getElementById("wishlistProducts");
+
+  const items = products.filter(product =>
+    wishlist.includes(product.id)
+  );
+
+  container.innerHTML = items.map(product => `
+
+    <div class="product">
+
+      <img src="${product.image}" alt="${product.name}">
+
+      <h3>${product.name}</h3>
+
+      <p class="price">₹${product.price}</p>
+
+      <button class="btn black-btn"
+        onclick="toggleWishlist(${product.id})">
+        Remove ♥
+      </button>
+
+    </div>
+
+  `).join("");
+
+  if(items.length === 0) {
+    container.innerHTML = "<p>No favourite products yet.</p>";
+  }
+
+}
+
+/* WHATSAPP CHECKOUT */
+
+document.getElementById("checkoutForm")
+.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  if(cart.length === 0) {
+
+    alert("Please add products to your cart first!");
+
+    return;
+
+  }
+
+  const name =
+    document.getElementById("customerName").value;
+
+  const phone =
+    document.getElementById("customerPhone").value;
+
+  const address =
+    document.getElementById("customerAddress").value;
+
+  let total = 0;
+
+  let message =
+    "Hello Noor Ul Ain Hijab! I want to place an order.\n\n";
+
+  message += "Customer: " + name + "\n";
+  message += "Phone: " + phone + "\n";
+  message += "Address: " + address + "\n\n";
+
+  message += "ORDER DETAILS:\n";
+
+  cart.forEach(item => {
+
+    message += item.name + " - ₹" + item.price + "\n";
+
+    total += item.price;
+
+  });
+
+  message += "\nTotal Amount: ₹" + total;
+
+  const whatsappURL =
+    "https://wa.me/919307953606?text=" +
+    encodeURIComponent(message);
+
+  window.open(whatsappURL,"_blank");
+
+});
+
+/* MOBILE MENU */
+
+function toggleMenu() {
+
+  document.getElementById("navbar")
+    .classList.toggle("show");
+
+}
+
+function closeMenu() {
+
+  document.getElementById("navbar")
+    .classList.remove("show");
+
+}
+
+/* START WEBSITE */
+
+renderProducts();
+
+updateCart();
+
+renderWishlist();
+
+</script>
+
+</body>
+</html>
