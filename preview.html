@@ -856,56 +856,107 @@ function renderProducts() {
 
     </div>
 
-  `).join("");
-
-  if(filtered.length === 0) {
-    container.innerHTML = "<p>No products found.</p>";
+const products = [
+  {
+    id: 1,
+    name: "Hijab Collection 01",
+    price: 399,
+    category: "Chiffon",
+    image: "image/photo_2026-12-07_10-28-25%20(2).jpg"
+  },
+  {
+    id: 2,
+    name: "Hijab Collection 02",
+    price: 449,
+    category: "Jersey",
+    image: "image/photo_2026-12-07_10-29-59.jpg"
+  },
+  {
+    id: 3,
+    name: "Hijab Collection 03",
+    price: 499,
+    category: "Cotton",
+    image: "image/photo_2026-12-07_10-30-04.jpg"
+  },
+  {
+    id: 4,
+    name: "Hijab Collection 04",
+    price: 399,
+    category: "Premium",
+    image: "image/photo_2026-12-07_10-30-06.jpg"
+  },
+  {
+    id: 5,
+    name: "Hijab Collection 05",
+    price: 499,
+    category: "Chiffon",
+    image: "image/photo_2026-12-07_10-30-11.jpg"
+  },
+  {
+    id: 6,
+    name: "Hijab Collection 06",
+    price: 549,
+    category: "Jersey",
+    image: "image/photo_2026-12-07_10-30-15.jpg"
+  },
+  {
+    id: 7,
+    name: "Hijab Collection 07",
+    price: 399,
+    category: "Cotton",
+    image: "image/photo_2026-12-07_10-30-24.jpg"
+  },
+  {
+    id: 8,
+    name: "Hijab Collection 08",
+    price: 449,
+    category: "Premium",
+    image: "image/photo_2026-12-07_10-30-25.jpg"
+  },
+  {
+    id: 9,
+    name: "Hijab Collection 09",
+    price: 499,
+    category: "Chiffon",
+    image: "image/photo_2026-12-07_10-30-30.jpg"
+  },
+  {
+    id: 10,
+    name: "Hijab Collection 10",
+    price: 599,
+    category: "Jersey",
+    image: "image/photo_2026-12-07_10-30-43.jpg"
+  },
+  {
+    id: 11,
+    name: "Hijab Collection 11",
+    price: 449,
+    category: "Cotton",
+    image: "image/photo_2026-12-07_10-30-48.jpg"
+  },
+  {
+    id: 12,
+    name: "Hijab Collection 12",
+    price: 549,
+    category: "Premium",
+    image: "image/photo_2026-12-07_10-30-57.jpg"
+  },
+  {
+    id: 13,
+    name: "Hijab Collection 13",
+    price: 499,
+    category: "Chiffon",
+    image: "image/photo_2026-12-07_10-31-01.jpg"
+  },
+  {
+    id: 14,
+    name: "Hijab Collection 14",
+    price: 599,
+    category: "Jersey",
+    image: "image/photo_2026-12-07_10-31-06.jpg"
   }
+];
 
-}
-
-/* CATEGORY FILTER */
-
-function setCategory(category, button) {
-
-  selectedCategory = category;
-
-  document.querySelectorAll(".filter-btn")
-    .forEach(btn => btn.classList.remove("active"));
-
-  button.classList.add("active");
-
-  renderProducts();
-
-}
-
-/* ADD TO CART */
-
-function addToCart(id) {
-
-  const product = products.find(p => p.id === id);
-
-  cart.push(product);
-
-  updateCart();
-
-  alert(product.name + " added to cart!");
-
-}
-
-/* UPDATE CART */
-
-function updateCart() {
-
-  const container = document.getElementById("cartItems");
-
-  let total = 0;
-
-  if(cart.length === 0) {
-
-    container.innerHTML = "Your cart is empty.";
-
-  } else {
 
     container.innerHTML = cart.map((item,index) => `
 
