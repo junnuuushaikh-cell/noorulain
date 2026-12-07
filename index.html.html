@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Noor Ul Ain | Premium Hijabs</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #080808;
+    border-bottom: 1px solid #29241b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #d6b56d;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d6b56d;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+    linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.75)),
+    url('images/banner.jpg') center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 750px;
+    animation: fadeUp 1.2s ease;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 75px);
+    color: #e3c582;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: #d6b56d;
+    color: black;
+    padding: 13px 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+    border: 1px solid #d6b56d;
+}
+
+.gold-btn:hover {
+    background: transparent;
+    color: #d6b56d;
+}
+
+/* SECTION */
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #d6b56d;
+}
+
+.section-title p {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.product {
+    background: #111;
+    border: 1px solid #29241b;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    border-color: #d6b56d;
+}
+
+.product img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 22px;
+    text-align: center;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #d6b56d;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.order-btn {
+    display: block;
+    padding: 11px;
+    background: #d6b56d;
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: white;
+}
+
+/* ABOUT */
+
+.about {
+    background: #111;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    color: #ccc;
+    line-height: 2;
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #bbb;
+    margin: 15px 0 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    border-top: 1px solid #29241b;
+    text-align: center;
+    padding: 30px 15px;
+    color: #888;
+    font-size: 12px;
+}
+
+footer span {
+    color: #d6b56d;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 10px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product img {
+        height: 220px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 17px;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+
+    .section-title h2 {
+        font-size: 33px;
+    }
+}
+
+@media(max-width: 430px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product img {
+        height: 330px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="logo">NOOR UL AIN</div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#collection">COLLECTION</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Elegance in Every Wrap</h1>
+
+        <p>
+            Discover the beauty of modest fashion.
+            Explore our exclusive hijab collection
+            made for elegance, comfort and confidence.
+        </p>
+
+        <a href="#collection" class="gold-btn">
+            EXPLORE COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- COLLECTION -->
+
+<section id="collection">
+
+    <div class="section-title">
+
+        <h2>Our Collection</h2>
+
+        <p>Discover Your Perfect Style</p>
+
+    </div>
+
+
+    <div class="products">
+
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product">
+
+            <img src="images/hijab1.jpg" alt="Premium Hijab">
+
+            <div class="product-info">
+
+                <h3>Premium Hijab</h3>
+
+                <div class="price">₹299</div>
+
+                <a class="order-btn"
+                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Premium%20Hijab."
+                target="_blank">
+                    ORDER ON WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product">
+
+            <img src="images/hijab2.jpg" alt="Luxury Hijab">
+
+            <div class="product-info">
+
+                <h3>Luxury Hijab</h3>
+
+                <div class="price">₹399</div>
+
+                <a class="order-btn"
+                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Luxury%20Hijab."
+                target="_blank">
+                    ORDER ON WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product">
+
+            <img src="images/hijab3.jpg" alt="Classic Hijab">
+
+            <div class="product-info">
+
+                <h3>Classic Hijab</h3>
+
+                <div class="price">₹349</div>
+
+                <a class="order-btn"
+                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Classic%20Hijab."
+                target="_blank">
+                    ORDER ON WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product">
+
+            <img src="images/hijab4.jpg" alt="Elegant Hijab">
+
+            <div class="product-info">
+
+                <h3>Elegant Hijab</h3>
+
+                <div class="price">₹449</div>
+
+                <a class="order-btn"
+                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Elegant%20Hijab."
+                target="_blank">
+                    ORDER ON WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="product">
+
+            <img src="images/hijab5.jpg" alt="Soft Hijab">
+
+            <div class="product-info">
+
+                <h3>Soft Hijab</h3>
+
+                <div class="price">₹299</div>
+
+                <a class="order-btn"
+                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Soft%20Hijab."
+                target="_blank">
+                    ORDER ON WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 6 -->
+
+        <div class="product">
+
+            <img src="images/hijab6.jpg" alt="Royal Hijab">
+
+            <div class="product-info">
+
+                <h3>Royal Hijab</h3>
+
+                <div class="price">₹499</div>
+
+                <a class="order-btn"
+                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Royal%20Hijab."
+                target="_blank">
+                    ORDER ON WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="section-title">
+
+        <h2>About Noor Ul Ain</h2>
+
+    </div>
+
+    <div class="about-content">
+
+        <p>
+            Welcome to Noor Ul Ain, where elegance meets modesty.
+
+            Our collection celebrates the beauty of modest fashion
+            with stylish, comfortable and elegant hijabs.
+
+            We believe every woman deserves to feel confident
+            and beautiful in her own style.
+
+            Discover your elegance with Noor Ul Ain.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="section-title">
+
+        <h2>Connect With Us</h2>
+
+        <p>We would love to hear from you</p>
+
+    </div>
+
+    <p>For orders and enquiries, contact us on WhatsApp.</p>
+
+    <a href="https://wa.me/919307953606"
+    target="_blank" class="gold-btn">
+        CHAT ON WHATSAPP
+    </a>
+
+    <br><br><br>
+
+    <a href="https://instagram.com/noorulainhijab"
+    target="_blank" class="gold-btn">
+        FOLLOW ON INSTAGRAM
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 <span>NOOR UL AIN</span>. All Rights Reserved.</p>
+
+    <p>Elegance • Modesty • Style</p>
+
+</footer>
+
+</body>
+</html>
