@@ -4,8 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Noorul Ain | Premium Hijabs</title>
+<title>Noor Ul Ain | Premium Hijabs</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
@@ -16,17 +15,13 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     background: #080808;
     color: white;
     font-family: 'Poppins', sans-serif;
 }
-
-/* NAVBAR */
 
 header {
     display: flex;
@@ -50,16 +45,11 @@ header {
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 25px;
+    margin-left: 20px;
     font-size: 13px;
-    transition: 0.3s;
 }
 
-nav a:hover {
-    color: #d6b56d;
-}
-
-/* HERO */
+nav a:hover { color: #d6b56d; }
 
 .hero {
     min-height: 620px;
@@ -69,14 +59,11 @@ nav a:hover {
     text-align: center;
     padding: 60px 20px;
     background:
-    linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.75)),
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
     url('images/banner.jpg') center/cover no-repeat;
 }
 
-.hero-content {
-    max-width: 750px;
-    animation: fadeUp 1.2s ease;
-}
+.hero-content { max-width: 750px; }
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
@@ -100,7 +87,6 @@ nav a:hover {
     text-decoration: none;
     font-size: 13px;
     font-weight: 600;
-    transition: 0.3s;
     border: 1px solid #d6b56d;
 }
 
@@ -109,11 +95,7 @@ nav a:hover {
     color: #d6b56d;
 }
 
-/* SECTION */
-
-section {
-    padding: 85px 8%;
-}
+section { padding: 85px 8%; }
 
 .section-title {
     text-align: center;
@@ -132,8 +114,6 @@ section {
     margin-top: 10px;
 }
 
-/* PRODUCTS */
-
 .products {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -144,7 +124,7 @@ section {
     background: #111;
     border: 1px solid #29241b;
     overflow: hidden;
-    transition: 0.4s;
+    transition: .4s;
 }
 
 .product:hover {
@@ -157,6 +137,7 @@ section {
     height: 340px;
     object-fit: cover;
     display: block;
+    cursor: zoom-in;
 }
 
 .product-info {
@@ -173,7 +154,6 @@ section {
 .price {
     color: #d6b56d;
     margin-bottom: 18px;
-    font-size: 16px;
 }
 
 .order-btn {
@@ -184,14 +164,18 @@ section {
     text-decoration: none;
     font-size: 13px;
     font-weight: 600;
-    transition: 0.3s;
 }
 
-.order-btn:hover {
-    background: white;
-}
+.order-btn:hover { background: white; }
 
-/* ABOUT */
+.new-arrivals-section { background: #0d0d0d; }
+
+.collection-note {
+    color: #aaa;
+    text-align: center;
+    font-size: 13px;
+    margin: -30px 0 35px;
+}
 
 .about {
     background: #111;
@@ -206,18 +190,12 @@ section {
     font-size: 14px;
 }
 
-/* CONTACT */
-
-.contact {
-    text-align: center;
-}
+.contact { text-align: center; }
 
 .contact p {
     color: #bbb;
     margin: 15px 0 25px;
 }
-
-/* FOOTER */
 
 footer {
     background: #050505;
@@ -228,27 +206,48 @@ footer {
     font-size: 12px;
 }
 
-footer span {
-    color: #d6b56d;
+footer span { color: #d6b56d; }
+
+/* FULL SCREEN PHOTO */
+
+.photo-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(0,0,0,.96);
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
 }
 
-/* ANIMATION */
+.photo-modal.show { display: flex; }
+
+.photo-modal img {
+    max-width: 95vw;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.close-photo {
+    position: absolute;
+    top: 18px;
+    right: 28px;
+    border: 0;
+    background: transparent;
+    color: white;
+    font-size: 38px;
+    cursor: pointer;
+}
 
 @keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
-/* MOBILE */
+.hero-content { animation: fadeUp 1.2s ease; }
 
-@media(max-width: 768px) {
-
+@media(max-width:768px) {
     header {
         flex-direction: column;
         gap: 15px;
@@ -259,323 +258,277 @@ footer span {
         display: flex;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 15px;
+        gap: 12px;
     }
 
-    nav a {
-        margin: 0;
-        font-size: 11px;
-    }
+    nav a { margin: 0; font-size: 11px; }
 
-    .hero {
-        min-height: 500px;
-    }
+    .hero { min-height: 500px; }
 
     .products {
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
     }
 
-    .product img {
-        height: 220px;
-    }
+    .product img { height: 220px; }
 
-    .product-info {
-        padding: 12px;
-    }
+    .product-info { padding: 12px; }
 
-    .product-info h3 {
-        font-size: 17px;
-    }
+    .product-info h3 { font-size: 17px; }
 
-    section {
-        padding: 60px 5%;
-    }
+    section { padding: 60px 5%; }
 
-    .section-title h2 {
-        font-size: 33px;
-    }
+    .section-title h2 { font-size: 33px; }
+
+    .photo-modal { padding: 12px; }
 }
 
-@media(max-width: 430px) {
-    .products {
-        grid-template-columns: 1fr;
-    }
-
-    .product img {
-        height: 330px;
-    }
+@media(max-width:430px) {
+    .products { grid-template-columns: 1fr; }
+    .product img { height: 330px; }
 }
-
 </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-
 <header>
-
     <div class="logo">NOORUL AIN</div>
-
     <nav>
         <a href="#home">HOME</a>
         <a href="#collection">COLLECTION</a>
+        <a href="#new-arrivals">NEW ARRIVALS</a>
         <a href="#about">ABOUT</a>
         <a href="#contact">CONTACT</a>
     </nav>
-
 </header>
 
-
-<!-- HERO SECTION -->
+<!-- HOME -->
 
 <section class="hero" id="home">
-
     <div class="hero-content">
-
         <h1>Elegance in Every Wrap</h1>
-
         <p>
             Discover the beauty of modest fashion.
             Explore our exclusive hijab collection
             made for elegance, comfort and confidence.
         </p>
-
         <a href="#collection" class="gold-btn">
             EXPLORE COLLECTION
         </a>
-
     </div>
-
 </section>
 
-
-<!-- COLLECTION -->
+<!-- OLD COLLECTION: 6 PRODUCTS -->
 
 <section id="collection">
-
     <div class="section-title">
-
         <h2>Our Collection</h2>
-
         <p>Discover Your Perfect Style</p>
-
     </div>
-
 
     <div class="products">
 
-
-        <!-- PRODUCT 1 -->
-
         <div class="product">
-
             <img src="image/image1.jpg" alt="Premium Hijab">
-
             <div class="product-info">
-
                 <h3>Premium Hijab</h3>
-
                 <div class="price">₹299</div>
-
-                <a class="order-btn"
-                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Premium%20Hijab."
-                target="_blank">
-                    ORDER ON WHATSAPP
-                </a>
-
+                <a class="order-btn" href="https://wa.me/919307953606?text=I%20want%20Premium%20Hijab" target="_blank">ORDER ON WHATSAPP</a>
             </div>
-
         </div>
 
-
-        <!-- PRODUCT 2 -->
-
         <div class="product">
-
-            <img src="image/image4.jpg" alt="Premium Hijab">
-
+            <img src="image/image4.jpg" alt="Luxury Hijab">
             <div class="product-info">
-
                 <h3>Luxury Hijab</h3>
-
                 <div class="price">₹299</div>
-
-                <a class="order-btn"
-                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Luxury%20Hijab."
-                target="_blank">
-                    ORDER ON WHATSAPP
-                </a>
-
+                <a class="order-btn" href="https://wa.me/919307953606?text=I%20want%20Luxury%20Hijab" target="_blank">ORDER ON WHATSAPP</a>
             </div>
-
         </div>
 
-
-        <!-- PRODUCT 3 -->
-
         <div class="product">
-
             <img src="image/image8.jpg" alt="Classic Hijab">
-
             <div class="product-info">
-
                 <h3>Classic Hijab</h3>
-
                 <div class="price">₹299</div>
-
-                <a class="order-btn"
-                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Classic%20Hijab."
-                target="_blank">
-                    ORDER ON WHATSAPP
-                </a>
-
+                <a class="order-btn" href="https://wa.me/919307953606?text=I%20want%20Classic%20Hijab" target="_blank">ORDER ON WHATSAPP</a>
             </div>
-
         </div>
 
-
-        <!-- PRODUCT 4 -->
-
         <div class="product">
-
             <img src="image/image16.jpg" alt="Elegant Hijab">
-
             <div class="product-info">
-
                 <h3>Elegant Hijab</h3>
-
                 <div class="price">₹299</div>
-
-                <a class="order-btn"
-                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Elegant%20Hijab."
-                target="_blank">
-                    ORDER ON WHATSAPP
-                </a>
-
+                <a class="order-btn" href="https://wa.me/919307953606?text=I%20want%20Elegant%20Hijab" target="_blank">ORDER ON WHATSAPP</a>
             </div>
-
         </div>
 
-
-        <!-- PRODUCT 5 -->
-
         <div class="product">
-
             <img src="image/image13.jpg" alt="Soft Hijab">
-
             <div class="product-info">
-
                 <h3>Soft Hijab</h3>
-
                 <div class="price">₹299</div>
-
-                <a class="order-btn"
-                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Soft%20Hijab."
-                target="_blank">
-                    ORDER ON WHATSAPP
-                </a>
-
+                <a class="order-btn" href="https://wa.me/919307953606?text=I%20want%20Soft%20Hijab" target="_blank">ORDER ON WHATSAPP</a>
             </div>
-
         </div>
 
-
-        <!-- PRODUCT 6 -->
-
         <div class="product">
-
             <img src="image/image10.jpg" alt="Royal Hijab">
-
             <div class="product-info">
-
                 <h3>Royal Hijab</h3>
-
                 <div class="price">₹299</div>
-
-                <a class="order-btn"
-                href="https://wa.me/919307953606?text=Hello%20Noor%20Ul%20Ain%2C%20I%20want%20to%20order%20Royal%20Hijab."
-                target="_blank">
-                    ORDER ON WHATSAPP
-                </a>
-
+                <a class="order-btn" href="https://wa.me/919307953606?text=I%20want%20Royal%20Hijab" target="_blank">ORDER ON WHATSAPP</a>
             </div>
-
         </div>
 
     </div>
-
 </section>
 
+<!-- NEW ARRIVALS: 30 SEPARATE PRODUCTS -->
+
+<section class="new-arrivals-section" id="new-arrivals">
+    <div class="section-title">
+        <h2>New Arrivals</h2>
+        <p>Explore Our Latest Hijab Collection</p>
+    </div>
+
+    <p class="collection-note">
+        30 New Hijab Designs
+    </p>
+
+    <div class="products" id="newArrivalsProducts"></div>
+</section>
 
 <!-- ABOUT -->
 
 <section class="about" id="about">
-
     <div class="section-title">
-
         <h2>About Noorul Ain</h2>
-
     </div>
 
     <div class="about-content">
-
         <p>
             Welcome to Noorul Ain, where elegance meets modesty.
-
             Our collection celebrates the beauty of modest fashion
             with stylish, comfortable and elegant hijabs.
-
             We believe every woman deserves to feel confident
             and beautiful in her own style.
-
             Discover your elegance with Noor Ul Ain.
         </p>
-
     </div>
-
 </section>
-
 
 <!-- CONTACT -->
 
 <section class="contact" id="contact">
-
     <div class="section-title">
-
         <h2>Connect With Us</h2>
-
         <p>We would love to hear from you</p>
-
     </div>
 
     <p>For orders and enquiries, contact us on WhatsApp.</p>
 
-    <a href="https://wa.me/919307953606"
-    target="_blank" class="gold-btn">
+    <a href="https://wa.me/919307953606" target="_blank" class="gold-btn">
         CHAT ON WHATSAPP
     </a>
 
     <br><br><br>
 
-    <a href="https://instagram.com/noorulainhijab"
-    target="_blank" class="gold-btn">
+    <a href="https://instagram.com/noorulainhijab" target="_blank" class="gold-btn">
         FOLLOW ON INSTAGRAM
     </a>
-
 </section>
 
-
-<!-- FOOTER -->
-
 <footer>
-
     <p>© 2026 <span>NOORUL AIN</span>. All Rights Reserved.</p>
-
     <p>Elegance • Modesty • Style</p>
-
 </footer>
+
+<!-- FULL SCREEN PHOTO VIEWER -->
+
+<div class="photo-modal" id="photoModal" aria-hidden="true">
+    <button class="close-photo" id="closePhoto">&times;</button>
+    <img id="fullPhoto" src="" alt="Full size product photo">
+</div>
+
+<script>
+
+// CREATE 30 NEW ARRIVAL PRODUCTS
+
+const newArrivalsContainer =
+document.getElementById('newArrivalsProducts');
+
+for (let i = 1; i <= 30; i++) {
+
+    const productName =
+    `New Arrival Hijab ${String(i).padStart(2, '0')}`;
+
+    const photoName = `new${i}.jpg`;
+
+    const message =
+    `Hello Noor Ul Ain, I want to order ${productName}.`;
+
+    const product = document.createElement('div');
+
+    product.className = 'product';
+
+    product.innerHTML = `
+        <img src="image/${photoName}"
+        alt="${productName}" loading="lazy">
+
+        <div class="product-info">
+            <h3>${productName}</h3>
+            <div class="price">₹299</div>
+
+            <a class="order-btn"
+            href="https://wa.me/919307953606?text=${encodeURIComponent(message)}"
+            target="_blank" rel="noopener">
+                ORDER ON WHATSAPP
+            </a>
+        </div>
+    `;
+
+    newArrivalsContainer.appendChild(product);
+}
+
+// FULL SCREEN PHOTO
+
+const photoModal = document.getElementById('photoModal');
+const fullPhoto = document.getElementById('fullPhoto');
+
+function openPhoto(src, alt) {
+    fullPhoto.src = src;
+    fullPhoto.alt = alt;
+    photoModal.classList.add('show');
+    photoModal.setAttribute('aria-hidden', 'false');
+}
+
+document.addEventListener('click', function(event) {
+    if (event.target.matches('.product img')) {
+        openPhoto(event.target.src, event.target.alt);
+    }
+});
+
+function closePhoto() {
+    photoModal.classList.remove('show');
+    photoModal.setAttribute('aria-hidden', 'true');
+    fullPhoto.src = '';
+}
+
+document.getElementById('closePhoto')
+.addEventListener('click', closePhoto);
+
+photoModal.addEventListener('click', function(event) {
+    if (event.target === photoModal) closePhoto();
+});
+
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') closePhoto();
+});
+
+</script>
 
 </body>
 </html>
