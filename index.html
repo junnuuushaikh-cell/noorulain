@@ -455,24 +455,35 @@ footer span { color: #d6b56d; }
 
 <script>
 
-// CREATE 30 NEW ARRIVAL PRODUCTS
+
+<script>
+
+// CREATE 8 NEW ARRIVAL PRODUCTS
 
 const newArrivalsContainer =
 document.getElementById('newArrivalsProducts');
 
-for (let i = 1; i <= 30; i++) {
+const photos = [
+    'photo_2026-12-11_23-12-01.jpg',
+    'photo_2026-12-11_23-12-02.jpg',
+    'photo_2026-12-11_23-12-03.jpg',
+    'photo_2026-12-11_23-12-04.jpg',
+    'photo_2026-12-11_23-12-05.jpg',
+    'photo_2026-12-11_23-12-06.jpg',
+    'photo_2026-12-11_23-12-08.jpg'
+];
 
-    const photoName = `photo_2026-12-11_23-12-01.jpg`;
-    `New Arrival Hijab ${String(i).padStart(2, '0')}`;
+photos.forEach((photoName, index) => {
 
-    const photoName = `photo_2026-12-11_23-12-03.jpg`;
+    const productName =
+    `New Arrival Hijab ${String(index + 1).padStart(2, '0')}`;
 
-    const message = 'photo_2026-12-11_23-12-02.jpg';
-    `Hello NoorUl Ain, I want to order ${productName}.`;
+    const message =
+    `Hello Noor Ul Ain, I want to order ${productName}.`;
 
     const product = document.createElement('div');
 
-    product.className = 'photo_2026-12-11_23-12-04.jpg';
+    product.className = 'product';
 
     product.innerHTML = `
         <img src="image/${photoName}"
@@ -491,7 +502,7 @@ for (let i = 1; i <= 30; i++) {
     `;
 
     newArrivalsContainer.appendChild(product);
-}
+});
 
 // FULL SCREEN PHOTO
 
@@ -529,6 +540,6 @@ document.addEventListener('keydown', function(event) {
 });
 
 </script>
-
 </body>
 </html>
+
